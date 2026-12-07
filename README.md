@@ -1,5 +1,7 @@
 # SwelogDb
 
+**Maintenance status:** This repository contains Entity Framework Core scaffolding for the Swelog business system's SQL Server database. It is not actively maintained by LTRData; an interested developer is welcome to take over maintenance.
+
 Entity Framework Core model for an existing Swelog SQL Server database. This library provides typed access to a business database schema covering customers, suppliers, orders, inventory, manufacturing, accounting and related reporting views.
 
 The repository contains the model imported in September 2023. It does not identify a supported Swelog product/database version, so compare the mappings with the database you intend to use. Database contents, provisioning scripts, migrations and a runnable Swelog application are not included.
